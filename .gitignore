@@ -1,2 +1,3 @@
 /build
-/.vscode
+config.bat
+node_modules
